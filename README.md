@@ -239,7 +239,7 @@ Open the local URL displayed in the terminal and upload a student CSV file.
 
 ## Author
 
-**Chitransh Srivastav**
+**Chetan Malik**
 
 M.Sc. Mathematics
 Indian Institute of Technology Guwahati
