@@ -170,7 +170,16 @@ These recommendations help translate predictions into actionable support measure
 
 ---
 
+## Features
 
+* Upload student datasets (.csv)
+* Predict academic failure risk
+* Generate risk probabilities
+* Identify high-risk students
+* Explain predictions using SHAP
+* Recommend interventions
+* Export predictions as CSV
+* Interactive Streamlit dashboard
 
 ---
 
